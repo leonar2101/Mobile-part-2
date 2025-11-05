@@ -1,4 +1,4 @@
-StrideLog - Fitness Tracker
+Fitness Tracker
 Desfrute de uma jornada saudável com nosso app de monitoramento fitness! Registre suas atividades, acompanhe seu progresso e mantenha-se motivado com um design intuitivo e seguro.
 
 Este projeto é um aplicativo móvel desenvolvido em Flutter que permite aos usuários monitorar suas atividades físicas. Ele utiliza um banco de dados local SQflite para persistência de dados e o provider para gerenciamento de estado.
